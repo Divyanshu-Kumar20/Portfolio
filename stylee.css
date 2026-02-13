@@ -1,0 +1,318 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+header {
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+    background-color: #F6E7BC;
+    color: white;
+    padding: 10px 10px;
+}
+
+.navbar {
+    width:90%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #0B2D72;
+    padding: 10px 20px;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: auto;
+}
+
+/* Nav Links */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: white;
+}
+
+/* Search Box */
+.search-box input {
+    border-radius: 20px 0 0 20px;
+    border: 1px solid gray;
+    padding: 6px 10px;
+    outline: none;
+}
+
+.search-box button {
+    border-radius: 20px 20px 20px 20px;
+    border: 1px solid gray;
+    padding: 6px 12px;
+    background: black;
+    color: white;
+}
+
+
+
+
+ul li {
+    margin: 0 15px;
+}
+
+ul li  {
+    display: inline;
+    margin: 0 15px;
+    text-align: center;
+}
+
+ul li a {
+    text-decoration: none;
+    color: black; 
+    transition: all 0.3s ease; 
+}
+
+ul li a:hover {
+    color: blueviolet;
+    font-size: 18px;
+    transform: scale(1.1);
+}
+
+.abc{
+    margin:0;
+    font-size:24px;
+    font-style: italic;
+}
+
+
+
+.main1{
+    background-color:#0992C2;
+    display: flex;
+    flex-direction: column;
+    height: auto; 
+    align-items: center; 
+    text-align: center; 
+}
+.main1 h1{
+    margin-bottom: 15px;
+}
+p{
+    max-width: 800px;
+    font-weight: 700;
+}
+
+.main2 {
+    display: flex;
+    height: auto;
+    background-color:#0AC4E0;
+    padding: 50px;
+    text-align: center;
+    flex-direction: column;
+}
+
+/* Heading */
+.main2 h1 {
+    font-style: italic;
+    /* margin-bottom: 30px; */
+}
+
+/* Education Cards */
+.edu-card {
+    width: 40%;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    font-weight: bold;
+    background-color: rgb(241, 233, 223);
+}
+
+.main3{
+    background-color:#F6E7BC;
+    display: flex;
+    height: auto;
+    text-align: center;
+    flex-direction: column;
+}
+
+.main3 h1{
+    font-style: italic;
+}
+
+.main4{
+    background-color:#0AC4E0;
+    display: flex;
+    height: auto;
+    text-align: center;
+    flex-direction: column;
+}
+
+.main4 h1{
+    font-style: italic;
+}
+
+
+footer {
+   background-color: #0B2D72;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;   /* Horizontal center */
+    justify-content: center; /* Vertical center */
+    padding: 15px 0;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+footer a:hover {
+    text-decoration: underline; 
+}
+
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    width: 25px;
+    height: 3px;
+    background: white;
+    margin: 4px 0;
+}
+
+
+
+/* for mobile devices */
+
+@media (max-width: 600px) {
+
+
+    /* Show hamburger */
+    .menu-toggle {
+        display: flex;
+    }
+
+    /* Hide nav links initially */
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 80px;
+        right: 0;
+        background: #0B2D72;
+        width: 100%;
+        text-align: center;
+        padding: 20px 0;
+    }
+
+    /* Show when active */
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li {
+        margin: 10px 0;
+    }
+
+    /* Hide search bar on mobile (optional) */
+    .search-container {
+        display: none;
+    }
+
+
+
+
+    /* Navbar */
+    ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .logo {
+        justify-content: center;
+    }
+
+    ul {
+        padding: 0;
+    }
+
+    ul li {
+        display: block;
+        margin: 8px 0;
+    }
+
+    /* Search Bar */
+    .search-container {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .search-bar {
+        width: 70%;
+    }
+
+    /* Sections Height Auto */
+    .main1,
+    .main2,
+    .main3,
+    .main4 {
+        height: auto;
+        padding: 30px 15px;
+    }
+
+    /* Cards Full Width */
+    .edu-card {
+        width: 90%;
+    }
+
+}
+ 
+/* for tablets */
+
+@media (max-width: 1024px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    ul li {
+        margin: 10px;
+    }
+
+    .edu-card {
+        width: 70%;
+    }
+
+    .main1,
+    .main2,
+    .main3,
+    .main4 {
+        height: auto;
+        padding: 40px 20px;
+    }
+
+}
